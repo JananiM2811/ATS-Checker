@@ -1,0 +1,52 @@
+.navbar {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  height: 64px;
+}
+.navbar-inner {
+  height: 64px; display: flex;
+  align-items: center; justify-content: space-between;
+}
+.navbar-logo {
+  display: flex; align-items: center; gap: 8px;
+  text-decoration: none; color: var(--text);
+  font-size: 18px; font-weight: 400;
+}
+.navbar-logo strong { font-weight: 600; }
+.navbar-free-badge {
+  background: var(--success-bg); color: var(--success);
+  font-size: 10px; font-weight: 600; padding: 2px 8px;
+  border-radius: 20px; text-transform: uppercase; letter-spacing: 0.5px;
+}
+.navbar-links { display: flex; align-items: center; gap: 8px; }
+.nav-link {
+  text-decoration: none; color: var(--text-muted); font-size: 14px;
+  padding: 6px 10px; border-radius: 8px; transition: all 0.15s;
+}
+.nav-link:hover, .nav-link.active { color: var(--text); background: var(--bg); }
+.nav-user { display: flex; align-items: center; gap: 8px; margin-left: 8px; }
+.nav-avatar {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--accent-light); color: var(--accent);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 600;
+}
+.nav-name { font-size: 14px; color: var(--text-muted); }
+.hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
+.hamburger span { display: block; width: 22px; height: 2px; background: var(--text); border-radius: 2px; }
+.mobile-menu {
+  background: white; border-top: 1px solid var(--border);
+  padding: 12px 24px; display: flex; flex-direction: column; gap: 4px;
+}
+.mobile-link {
+  display: block; padding: 10px; color: var(--text); text-decoration: none;
+  font-size: 15px; border-radius: 8px; border: none; background: none;
+  cursor: pointer; text-align: left;
+}
+.mobile-link:hover { background: var(--bg); }
+@media (max-width: 768px) {
+  .navbar-links { display: none; }
+  .hamburger { display: flex; }
+}

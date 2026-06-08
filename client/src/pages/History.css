@@ -1,0 +1,11 @@
+.history-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; }
+.history-header h1 { font-size: 24px; font-weight: 600; margin-bottom: 4px; }
+.history-header p { font-size: 14px; color: var(--text-muted); }
+.history-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+.history-item { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.history-score { font-size: 28px; font-weight: 700; min-width: 70px; text-align: center; }
+.history-info { flex: 1; min-width: 0; }
+.history-title { font-size: 15px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.history-date { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+.history-actions { display: flex; gap: 8px; flex-shrink: 0; }
+.pagination { display: flex; align-items: center; justify-content: center; gap: 16px; }
