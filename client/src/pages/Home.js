@@ -11,7 +11,7 @@ export default function Home() {
       {/* Hero */}
       <section className="hero">
         <div className="container">
-          <div className="hero-badge">100% Free · Powered by Claude AI · No Credit Card Needed</div>
+          <div className="hero-badge">100% Free · No Credit Card Needed</div>
           <h1 className="hero-title">
             Beat the ATS.<br />Get the Interview.
           </h1>
@@ -87,7 +87,7 @@ export default function Home() {
 
       <footer className="footer">
         <div className="container">
-          <p>Built with MERN Stack + Claude AI · Free forever · Open Source</p>
+          <p>Built with MERN Stack · Free forever · Open Source</p>
         </div>
       </footer>
     </div>
